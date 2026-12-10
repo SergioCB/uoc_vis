@@ -47,6 +47,9 @@ df = cargar_datos()
 
 st.write(f"**Provincias cargadas:** {len(df)}")
 
+
+
+
 # ============================================================
 # 3. CARGAR GEOJSON DE PROVINCIAS
 # ============================================================
@@ -68,6 +71,7 @@ def cargar_geojson():
 
 geojson = cargar_geojson()
 
+
 # ============================================================
 # 4. NORMALIZAR NOMBRES
 # ============================================================
@@ -85,15 +89,14 @@ def normalizar(texto):
 # Equivalencias entre los nombres del GeoJSON y el CSV
 equivalencias = {
     "a coruna": "coruna, a",
-    "alava": "araba/alava",
-    "alicante": "alicante/alicant",
-    "baleares": "balears, illes",
-    "castellon": "castellon/castello",
-    "guipuzcoa": "gipuzkoa",
+    "alacant/alicante": "alicante/alacant",
+    "bizkaia/vizcaya": "bizkaia",
+    "castello/castellon": "castellon/castello",
+    "gipuzkoa/guipuzcoa": "gipuzkoa",
+    "illes balears": "balears, illes",
     "la rioja": "rioja, la",
     "las palmas": "palmas, las",
-    "valencia": "valencia/valencia",
-    "vizcaya": "bizkaia"
+    "valencia/valencia": "valencia/valencia",
 }
 
 
