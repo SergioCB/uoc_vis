@@ -1,8 +1,4 @@
 streamlit
 pandas
-plotly.express
-requests
-unicodedata
-numpy
 plotly
-seaborn
+requests
