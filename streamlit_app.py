@@ -25,7 +25,7 @@ st.caption("EOAP · Distribución provincial · Total anual")
 @st.cache_data
 def cargar_datos():
     df = pd.read_csv(
-        "./Datos/EOAP_67183_clean.csv",
+        "./datos/EOAP_67183_clean.csv",
         sep=";",
         dtype=str,
         encoding="utf-8"
